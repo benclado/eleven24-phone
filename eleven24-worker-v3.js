@@ -1,4 +1,4 @@
-const CACHE='eleven24-shell-v3';
+const CACHE='eleven24-shell-v4';
 const assets=['./','./index.html','./eleven24-install-v3.webmanifest','./eleven24-logo-192.png','./eleven24-logo-512.png','./eleven24-logo-maskable.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(assets)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
